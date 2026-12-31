@@ -39,3 +39,5 @@ output/
 ## 依赖
 
 仅 Python 3 标准库（urllib / json / ssl），无第三方依赖。
+- [爬取方法论 (METHODOLOGY.md)](METHODOLOGY.md)
+- [skill/android-app-reverse-crawl/SKILL.md](skill/android-app-reverse-crawl/SKILL.md)
